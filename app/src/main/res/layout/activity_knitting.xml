@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0EFED"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/dataTextView"
+        android:layout_width="match_parent"
+        android:layout_height="572dp"
+        android:layout_marginTop="30dp"
+        android:textSize="20dp"
+        android:lineSpacingExtra="20sp"
+        android:text="Data will be displayed here." />
+
+    <EditText
+        android:id="@+id/newDataEditText"
+        android:layout_width="247dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/dataTextView"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="56dp"
+        android:layout_marginEnd="150dp"
+        android:hint="Enter new data" />
+
+    <Button
+        android:id="@+id/sendButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/newDataEditText"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="-51dp"
+        android:layout_marginEnd="28dp"
+        style="@style/EnhancedButton"
+        android:text="Send" />
+</RelativeLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:background="#F0EFED"
+    android:layout_height="fill_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="720dp"
+        android:orientation="vertical">
+
+
+        <ImageView
+            android:id="@+id/iv1"
+            android:layout_width="match_parent"
+            android:layout_height="204dp"
+            android:layout_marginTop="30dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/logo"/>
+
+        <Button
+            android:id="@+id/knit"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            style="@style/EnhancedButton"
+            android:layout_weight="1"
+            android:text="Knitting"
+
+            />
+        <Button
+            android:id="@+id/bt2"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            style="@style/EnhancedButton"
+            android:layout_weight="1"
+            android:text="Laughter club" />
+        <Button
+            android:id="@+id/bt3"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            style="@style/EnhancedButton"
+            android:layout_weight="1"
+            android:text="Yoga" />
+        <Button
+            android:id="@+id/bt4"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            style="@style/EnhancedButton"
+            android:layout_weight="1"
+            android:text="Cooking" />
+        <Button
+            android:id="@+id/bt5"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            style="@style/EnhancedButton"
+            android:layout_weight="1"
+            android:text="Arts" />
+
+        <Button
+            android:id="@+id/bt6"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:layout_marginBottom="30dp"
+            style="@style/EnhancedButton"
+            android:layout_weight="1"
+            android:text="News" />
+
+
+
+    </LinearLayout>
+</ScrollView>

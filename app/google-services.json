@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "501587244062",
+    "project_id": "timelessties-edba6",
+    "storage_bucket": "timelessties-edba6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:501587244062:android:0e628dac26027d7043aa0f",
+        "android_client_info": {
+          "package_name": "com.example.timeless_ties"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPSn337WzVNAyC4MMQZ93qda8erCeCMKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
